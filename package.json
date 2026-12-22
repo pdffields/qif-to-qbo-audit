@@ -1,0 +1,25 @@
+{
+  "name": "qif-to-qbo-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT Node.js CLI to parse Quicken .QIF bank and credit card ledgers, audit OL-222/CWE-1236 risks with BigInt cent math, and compile QuickBooks Web Connect .QBO (OFX 1.02 SGML) files.",
+  "type": "module",
+  "bin": {
+    "qif-to-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "qif",
+    "qbo",
+    "ofx",
+    "quicken",
+    "quickbooks",
+    "web-connect",
+    "ol-222",
+    "accounting",
+    "cli"
+  ],
+  "homepage": "https://www.pdffields.com/qif-to-qbo",
+  "license": "MIT"
+}
